@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Axzora </title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="bubble-heading movie-title-container">
+      <h1>Axzora Pvt Ltd</h1>
+    </div>
+    <nav class="main-nav">
+      <a href="#" onclick="showSection('home');return false;">Home</a>
+      <a href="#jobs-main" onclick="showSection('jobs-main');return false;">Jobs</a>
+      <a href="#events-main" onclick="showSection('events-main');return false;">Events</a>
+      <a href="#parties-main" onclick="showSection('parties-main');return false;">Parties</a>
+      <a href="#beer-main" onclick="showSection('beer-main');return false;">Beers</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero-intro">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80" alt="Fresher Jobs" />
+          <h3>Fresher Jobs</h3>
+          <p>Find the latest fresher job opportunities. Start your career with top companies and exciting roles!</p>
+          <a href="#jobs-section" class="hero-btn" data-section="jobs-main">Explore Jobs</a>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Goa Events" />
+          <h3>Upcoming Goa Events</h3>
+          <p>Find upcoming events in Goa and stay updated with the most happening events in Goa. Music, culture, and more await you!</p>
+          <a href="#events-section" class="hero-btn" data-section="events-main">See Events</a>
+        </div>
+        <div class="hero-card">
+          <img src="https://th.bing.com/th/id/OIP.oaVIsqzvTqYbWxLkuDOz7AHaE7?w=1200&h=800&c=7&r=0&o=7&pid=1.7&rm=3" alt="Goa Parties" />
+          <h3>Upcoming Goa Parties</h3>
+          <p>Get ready for the hottest parties in Goa! Find details about venues, timings, artists, and more.</p>
+          <a href="#food-section" class="hero-btn" data-section="parties-main">Party Time</a>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.pexels.com/photos/1267358/pexels-photo-1267358.jpeg?auto=compress&w=600&q=80" alt="Beer Prices" />
+          <h3>Goa Trending Beer Prices</h3>
+          <p>Explore the latest trending beer prices in Goa. Find your favorite brands, bottle sizes, and prices!</p>
+          <a href="#parties-section" class="hero-btn" data-section="beer-main">See Beer Prices</a>
+        </div>
+      </div>
+    </section>
+    <div class="main-section" id="jobs-main">
+      
+      <section id="jobs-section">
+        <h2>Career Development</h2>
+        <div class="card-container" id="jobs-container"></div>
+      </section>
+    </div>
+    <div class="main-section" id="events-main">
+      
+      <section id="events-section">
+        <h2>Upcoming Goa Events</h2>
+        <div class="card-container" id="events-container"></div>
+      </section>
+    </div>
+    <div class="main-section" id="parties-main">
+      
+      <section id="food-section">
+        <h2>Upcoming Goa Parties</h2>
+        <div class="card-container" id="food-container"></div>
+      </section>
+    </div>
+    <div class="main-section" id="beer-main">
+      
+      <section id="parties-section">
+        <h2>Goa Trending Beer Prices</h2>
+        <div class="card-container" id="parties-container"></div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>Axzora Pvt Ltd</h3>
+        <p>&copy; 2024 Axzora. All rights reserved.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Email: <a href="mailto:info@axzora.com">info@axzora.com</a></p>
+        <p>Goa, India</p>
+      </div>
+    </div>
+  </footer>
+  <script src="p.js"></script>
+  <script src="typewriter.js"></script>
+</body>
+</html> 
